@@ -100,4 +100,13 @@ footer {
     .accueil {
         padding: 25px 15px;
     }
+}.image-projet,
+.image-attestation {
+  display: block;
+  max-width: 100%;
+  width: 350px;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
